@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T21:15:19.533Z",
+ "updatedAt": "2026-12-01T10:42:32.793Z",
  "name": "Night'Flyn",
  "title": "Aeternal",
  "sex": "female",
@@ -8,7 +8,7 @@
  "world": "Gentebra",
  "residence": "Thais",
  "achievementPoints": 733,
- "lastLogin": "2026-11-30T16:26:25Z",
+ "lastLogin": "2026-12-01T05:39:08Z",
  "accountStatus": "Premium Account",
  "accountCreated": "2003-08-01T22:04:00Z",
  "loyaltyTitle": "Warrior of Tibia",
@@ -22,7 +22,7 @@
  "highscoreRanks": {
   "achievements": 80,
   "axefighting": 193,
-  "bosspoints": 270,
+  "bosspoints": 271,
   "bountypoints": 51,
   "charmpoints": 156,
   "clubfighting": 500,
@@ -34,14 +34,14 @@
   "goshnarstaint": null,
   "loyaltypoints": 137,
   "magiclevel": 196,
-  "shielding": 350,
+  "shielding": 351,
   "swordfighting": 70,
   "weeklytasks": 3
  },
  "skillRanks": {
   "achievements": 80,
   "axefighting": 193,
-  "bosspoints": 270,
+  "bosspoints": 271,
   "bountypoints": 51,
   "charmpoints": 156,
   "clubfighting": 500,
@@ -52,7 +52,7 @@
   "goshnarstaint": null,
   "loyaltypoints": 137,
   "magiclevel": 196,
-  "shielding": 350,
+  "shielding": 351,
   "swordfighting": 70,
   "weeklytasks": 3
  },
