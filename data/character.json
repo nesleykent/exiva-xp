@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-06T03:53:20.047Z",
+ "updatedAt": "2026-12-06T13:15:43.493Z",
  "name": "Night'Flyn",
  "title": "Aeternal",
  "sex": "female",
  "vocation": "Elder Druid",
- "level": 556,
+ "level": 557,
  "world": "Gentebra",
  "residence": "Thais",
- "achievementPoints": 733,
- "lastLogin": "2026-12-06T00:13:15Z",
+ "achievementPoints": 740,
+ "lastLogin": "2026-12-06T11:01:04Z",
  "accountStatus": "Premium Account",
  "accountCreated": "2003-08-01T22:04:00Z",
  "loyaltyTitle": "Warrior of Tibia",
@@ -20,9 +20,9 @@
   }
  ],
  "highscoreRanks": {
-  "achievements": 80,
+  "achievements": 77,
   "axefighting": 193,
-  "bosspoints": 269,
+  "bosspoints": 263,
   "bountypoints": 56,
   "charmpoints": 150,
   "clubfighting": 502,
@@ -39,9 +39,9 @@
   "weeklytasks": 3
  },
  "skillRanks": {
-  "achievements": 80,
+  "achievements": 77,
   "axefighting": 193,
-  "bosspoints": 269,
+  "bosspoints": 263,
   "bountypoints": 56,
   "charmpoints": 150,
   "clubfighting": 502,
