@@ -18,23 +18,23 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2679,
-    "value": 319766980774
+    "value": 320001078545
    },
    {
     "rank": 3,
     "name": "Hiro Teensina",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 2413,
-    "value": 233842740473
+    "level": 2414,
+    "value": 234089164267
    },
    {
     "rank": 4,
     "name": "Restlin",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 2367,
-    "value": 220563011063
+    "level": 2368,
+    "value": 220833137985
    },
    {
     "rank": 5,
@@ -42,7 +42,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2248,
-    "value": 189069619539
+    "value": 189072510857
    },
    {
     "rank": 6,
@@ -50,7 +50,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2242,
-    "value": 187519001806
+    "value": 187519092296
    },
    {
     "rank": 7,
@@ -58,23 +58,23 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2171,
-    "value": 170091629987
+    "value": 170178005708
    },
    {
     "rank": 8,
     "name": "Fa vey",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 2056,
-    "value": 144543258014
+    "level": 2057,
+    "value": 144716235301
    },
    {
     "rank": 9,
     "name": "Nxte",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1989,
-    "value": 130942392720
+    "level": 1990,
+    "value": 131057344716
    },
    {
     "rank": 10,
@@ -90,7 +90,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1804,
-    "value": 97661866754
+    "value": 97661881784
    },
    {
     "rank": 12,
@@ -98,7 +98,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1804,
-    "value": 97534061486
+    "value": 97639177999
    },
    {
     "rank": 13,
@@ -106,7 +106,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1764,
-    "value": 91318077457
+    "value": 91320304825
    },
    {
     "rank": 14,
@@ -114,7 +114,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1740,
-    "value": 87510284162
+    "value": 87530511925
    },
    {
     "rank": 15,
@@ -122,15 +122,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1732,
-    "value": 86301841843
+    "value": 86321260040
    },
    {
     "rank": 16,
     "name": "Jao Claude Andaime",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1725,
-    "value": 85280935661
+    "level": 1726,
+    "value": 85421405724
    },
    {
     "rank": 17,
@@ -142,6 +142,14 @@
    },
    {
     "rank": 18,
+    "name": "Diinoco",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1696,
+    "value": 81138693263
+   },
+   {
+    "rank": 19,
     "name": "Doctor Abdo",
     "vocation": "Elder Druid",
     "world": "Gentebra",
@@ -149,20 +157,12 @@
     "value": 81094640146
    },
    {
-    "rank": 19,
-    "name": "Diinoco",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1695,
-    "value": 81007108375
-   },
-   {
     "rank": 20,
     "name": "Druiidguaba",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1678,
-    "value": 78541109272
+    "level": 1679,
+    "value": 78692421101
    },
    {
     "rank": 21,
@@ -170,7 +170,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1675,
-    "value": 78134110341
+    "value": 78138628378
    },
    {
     "rank": 22,
@@ -193,16 +193,16 @@
     "name": "Genezyzz",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1555,
-    "value": 62486049657
+    "level": 1556,
+    "value": 62618596541
    },
    {
     "rank": 25,
     "name": "Eduh Loving",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1550,
-    "value": 61889146269
+    "level": 1551,
+    "value": 61952151052
    },
    {
     "rank": 26,
@@ -210,15 +210,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1523,
-    "value": 58730435918
+    "value": 58751726697
    },
    {
     "rank": 27,
     "name": "Luuh Druid",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1518,
-    "value": 58180481734
+    "level": 1519,
+    "value": 58201940438
    },
    {
     "rank": 28,
@@ -226,7 +226,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1515,
-    "value": 57827796604
+    "value": 57829728694
    },
    {
     "rank": 29,
@@ -234,15 +234,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1504,
-    "value": 56487124447
+    "value": 56487205210
    },
    {
     "rank": 30,
     "name": "Flandy",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1497,
-    "value": 55794967929
+    "level": 1498,
+    "value": 55810917258
    },
    {
     "rank": 31,
@@ -250,15 +250,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1478,
-    "value": 53695023017
+    "value": 53695030503
    },
    {
     "rank": 32,
     "name": "Vannak Wrath",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1445,
-    "value": 50164127504
+    "level": 1446,
+    "value": 50187297503
    },
    {
     "rank": 33,
@@ -266,7 +266,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1402,
-    "value": 45776716559
+    "value": 45789921919
    },
    {
     "rank": 34,
@@ -274,15 +274,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1378,
-    "value": 43445161574
+    "value": 43495291907
    },
    {
     "rank": 35,
     "name": "Aevin",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1359,
-    "value": 41669807350
+    "level": 1360,
+    "value": 41758267137
    },
    {
     "rank": 36,
@@ -290,7 +290,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1342,
-    "value": 40165891618
+    "value": 40177480432
    },
    {
     "rank": 37,
@@ -298,7 +298,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1339,
-    "value": 39893084071
+    "value": 39894047594
    },
    {
     "rank": 38,
@@ -314,15 +314,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1338,
-    "value": 39768441644
+    "value": 39805479597
    },
    {
     "rank": 40,
     "name": "Mustafariy",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1317,
-    "value": 37981295382
+    "level": 1318,
+    "value": 38028823899
    },
    {
     "rank": 41,
@@ -338,39 +338,39 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1306,
-    "value": 36965581102
+    "value": 36978577162
    },
    {
     "rank": 43,
     "name": "Arianwen",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1298,
-    "value": 36327095143
+    "level": 1299,
+    "value": 36392925879
    },
    {
     "rank": 44,
+    "name": "Nezuko Kirishima",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1295,
+    "value": 36029226559
+   },
+   {
+    "rank": 45,
     "name": "Dark Obscuro",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1294,
-    "value": 35990957634
-   },
-   {
-    "rank": 45,
-    "name": "Nezuko Kirishima",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1293,
-    "value": 35878913457
+    "value": 36020624586
    },
    {
     "rank": 46,
     "name": "Ell Droid Cansado",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1282,
-    "value": 35031490327
+    "level": 1283,
+    "value": 35046092532
    },
    {
     "rank": 47,
@@ -386,7 +386,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1268,
-    "value": 33854258294
+    "value": 33860674390
    },
    {
     "rank": 49,
@@ -394,7 +394,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1258,
-    "value": 33035084390
+    "value": 33060445199
    },
    {
     "rank": 50,
@@ -402,7 +402,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1248,
-    "value": 32241008386
+    "value": 32281157195
    }
   ],
   "highscore_page": {
