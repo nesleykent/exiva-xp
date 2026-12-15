@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T22:19:52.426Z",
+ "updatedAt": "2026-12-15T16:42:13.655Z",
  "name": "Night'Flyn",
  "title": "Aeternal",
  "sex": "female",
@@ -16,19 +16,19 @@
   {
    "name": "Fibula Village 3",
    "town": "Thais",
-   "paidUntil": "2026-12-15"
+   "paidUntil": "2027-01-14"
   }
  ],
  "highscoreRanks": {
   "achievements": 77,
   "axefighting": 193,
-  "bosspoints": 263,
+  "bosspoints": 262,
   "bountypoints": 58,
   "charmpoints": 149,
   "clubfighting": 501,
   "distancefighting": null,
   "dromescore": 141,
-  "experience": 250,
+  "experience": 249,
   "fishing": 3,
   "fistfighting": 5,
   "goshnarstaint": null,
@@ -41,7 +41,7 @@
  "skillRanks": {
   "achievements": 77,
   "axefighting": 193,
-  "bosspoints": 263,
+  "bosspoints": 262,
   "bountypoints": 58,
   "charmpoints": 149,
   "clubfighting": 501,
