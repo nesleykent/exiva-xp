@@ -18,7 +18,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2686,
-    "value": 322294258256
+    "value": 322458318749
    },
    {
     "rank": 3,
@@ -26,15 +26,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2419,
-    "value": 235596733103
+    "value": 235608490080
    },
    {
     "rank": 4,
     "name": "Restlin",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 2376,
-    "value": 223237378966
+    "level": 2377,
+    "value": 223528769384
    },
    {
     "rank": 5,
@@ -57,8 +57,8 @@
     "name": "Jack Black Sabbath",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 2175,
-    "value": 171236945218
+    "level": 2176,
+    "value": 171349847498
    },
    {
     "rank": 8,
@@ -74,7 +74,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1999,
-    "value": 132745748574
+    "value": 132831245814
    },
    {
     "rank": 10,
@@ -98,7 +98,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1805,
-    "value": 97805369208
+    "value": 97805369801
    },
    {
     "rank": 13,
@@ -137,8 +137,8 @@
     "name": "Sojoker",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1728,
-    "value": 85845173076
+    "level": 1730,
+    "value": 86050288112
    },
    {
     "rank": 18,
@@ -146,7 +146,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1706,
-    "value": 82549145498
+    "value": 82551053862
    },
    {
     "rank": 19,
@@ -162,15 +162,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1691,
-    "value": 80373696106
+    "value": 80376596940
    },
    {
     "rank": 21,
     "name": "Maasz",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1679,
-    "value": 78698549968
+    "level": 1680,
+    "value": 78776283148
    },
    {
     "rank": 22,
@@ -194,7 +194,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1565,
-    "value": 63692040751
+    "value": 63697433228
    },
    {
     "rank": 25,
@@ -210,7 +210,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1527,
-    "value": 59176581023
+    "value": 59176740896
    },
    {
     "rank": 27,
@@ -290,23 +290,23 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1344,
-    "value": 40293749586
+    "value": 40316364246
    },
    {
     "rank": 37,
+    "name": "King Cahaya",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1343,
+    "value": 40263702716
+   },
+   {
+    "rank": 38,
     "name": "Louisx",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1343,
     "value": 40252330289
-   },
-   {
-    "rank": 38,
-    "name": "King Cahaya",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1343,
-    "value": 40235889187
    },
    {
     "rank": 39,
@@ -330,7 +330,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1314,
-    "value": 37659423563
+    "value": 37668741731
    },
    {
     "rank": 42,
