@@ -26,7 +26,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 2421,
-    "value": 236006679314
+    "value": 236181800275
    },
    {
     "rank": 4,
@@ -82,7 +82,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1965,
-    "value": 126198784457
+    "value": 126260469801
    },
    {
     "rank": 11,
@@ -90,7 +90,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1810,
-    "value": 98528020537
+    "value": 98533981371
    },
    {
     "rank": 12,
@@ -121,8 +121,8 @@
     "name": "Jao Claude Andaime",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1736,
-    "value": 86932633349
+    "level": 1737,
+    "value": 87079771216
    },
    {
     "rank": 16,
@@ -146,7 +146,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1710,
-    "value": 83137721498
+    "value": 83137972040
    },
    {
     "rank": 19,
@@ -178,7 +178,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1624,
-    "value": 71124463762
+    "value": 71234700238
    },
    {
     "rank": 23,
@@ -193,8 +193,8 @@
     "name": "Genezyzz",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1566,
-    "value": 63860402414
+    "level": 1567,
+    "value": 64003256878
    },
    {
     "rank": 25,
@@ -202,7 +202,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1556,
-    "value": 62619779459
+    "value": 62653610067
    },
    {
     "rank": 26,
@@ -218,7 +218,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1524,
-    "value": 58826738606
+    "value": 58827550585
    },
    {
     "rank": 28,
@@ -234,7 +234,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1506,
-    "value": 56782011477
+    "value": 56782019903
    },
    {
     "rank": 30,
@@ -250,7 +250,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1479,
-    "value": 53782129880
+    "value": 53783588100
    },
    {
     "rank": 32,
@@ -258,15 +258,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1451,
-    "value": 50765451323
+    "value": 50771567185
    },
    {
     "rank": 33,
     "name": "Mithjynn",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1403,
-    "value": 45880078326
+    "level": 1404,
+    "value": 45931259548
    },
    {
     "rank": 34,
@@ -289,8 +289,8 @@
     "name": "King Cahaya",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1344,
-    "value": 40365088200
+    "level": 1345,
+    "value": 40374512180
    },
    {
     "rank": 37,
@@ -306,7 +306,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1342,
-    "value": 40135098375
+    "value": 40147110519
    },
    {
     "rank": 39,
@@ -322,31 +322,31 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1327,
-    "value": 38778010582
+    "value": 38838146601
    },
    {
     "rank": 41,
+    "name": "Itz Olsen",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1316,
+    "value": 37883468843
+   },
+   {
+    "rank": 42,
     "name": "Trefor Das Sombras",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1315,
-    "value": 37780783961
+    "value": 37780939373
    },
    {
-    "rank": 42,
+    "rank": 43,
     "name": "Nezuko Kirishima",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1315,
     "value": 37776839045
-   },
-   {
-    "rank": 43,
-    "name": "Itz Olsen",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1315,
-    "value": 37759199422
    },
    {
     "rank": 44,
@@ -370,7 +370,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1289,
-    "value": 35601996374
+    "value": 35602617202
    },
    {
     "rank": 47,
@@ -402,7 +402,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1264,
-    "value": 33512883180
+    "value": 33536156902
    }
   ],
   "highscore_page": {
