@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T22:32:53.349Z",
+ "updatedAt": "2026-12-22T11:23:13.021Z",
  "name": "Night'Flyn",
  "title": "Aeternal",
  "sex": "female",
@@ -25,7 +25,7 @@
   "bosspoints": 262,
   "bountypoints": 59,
   "charmpoints": 149,
-  "clubfighting": 501,
+  "clubfighting": 500,
   "distancefighting": null,
   "dromescore": 141,
   "experience": 247,
@@ -34,7 +34,7 @@
   "goshnarstaint": null,
   "loyaltypoints": 139,
   "magiclevel": 198,
-  "shielding": 351,
+  "shielding": 350,
   "swordfighting": 70,
   "weeklytasks": 3
  },
@@ -44,7 +44,7 @@
   "bosspoints": 262,
   "bountypoints": 59,
   "charmpoints": 149,
-  "clubfighting": 501,
+  "clubfighting": 500,
   "distancefighting": null,
   "dromescore": 141,
   "fishing": 3,
@@ -52,7 +52,7 @@
   "goshnarstaint": null,
   "loyaltypoints": 139,
   "magiclevel": 198,
-  "shielding": 351,
+  "shielding": 350,
   "swordfighting": 70,
   "weeklytasks": 3
  },

@@ -114,15 +114,15 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1751,
-    "value": 89286708376
+    "value": 89288552714
    },
    {
     "rank": 15,
     "name": "Jao Claude Andaime",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1737,
-    "value": 87082312216
+    "level": 1738,
+    "value": 87238561082
    },
    {
     "rank": 16,
@@ -130,7 +130,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1736,
-    "value": 86909357556
+    "value": 86910055339
    },
    {
     "rank": 17,
@@ -146,7 +146,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1712,
-    "value": 83409072197
+    "value": 83410953119
    },
    {
     "rank": 19,
@@ -170,7 +170,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1680,
-    "value": 78791140668
+    "value": 78791189020
    },
    {
     "rank": 22,
@@ -210,7 +210,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1532,
-    "value": 59712766459
+    "value": 59775727489
    },
    {
     "rank": 27,
@@ -218,7 +218,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1525,
-    "value": 58888435692
+    "value": 58890720946
    },
    {
     "rank": 28,
@@ -242,7 +242,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1505,
-    "value": 56640110768
+    "value": 56684432945
    },
    {
     "rank": 31,
@@ -290,7 +290,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1346,
-    "value": 40493244150
+    "value": 40509961803
    },
    {
     "rank": 37,
@@ -334,19 +334,19 @@
    },
    {
     "rank": 42,
+    "name": "Itz Olsen",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1318,
+    "value": 38013891696
+   },
+   {
+    "rank": 43,
     "name": "Trefor Das Sombras",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1317,
     "value": 37970322149
-   },
-   {
-    "rank": 43,
-    "name": "Itz Olsen",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1316,
-    "value": 37883468843
    },
    {
     "rank": 44,
