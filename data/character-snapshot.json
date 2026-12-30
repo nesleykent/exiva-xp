@@ -81,8 +81,8 @@
     "name": "Lady Steven Seagall",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1973,
-    "value": 127689207554
+    "level": 1974,
+    "value": 127833174273
    },
    {
     "rank": 11,
@@ -121,8 +121,8 @@
     "name": "Jao Claude Andaime",
     "vocation": "Elder Druid",
     "world": "Gentebra",
-    "level": 1749,
-    "value": 88929517627
+    "level": 1750,
+    "value": 89035768803
    },
    {
     "rank": 16,
@@ -186,7 +186,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1584,
-    "value": 66059415831
+    "value": 66107372452
    },
    {
     "rank": 24,
@@ -202,7 +202,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1561,
-    "value": 63177359737
+    "value": 63225107800
    },
    {
     "rank": 26,
@@ -210,7 +210,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1547,
-    "value": 61470353404
+    "value": 61540832091
    },
    {
     "rank": 27,
@@ -242,7 +242,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1509,
-    "value": 57092329725
+    "value": 57093972657
    },
    {
     "rank": 31,
@@ -250,7 +250,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1480,
-    "value": 53873263716
+    "value": 53873949995
    },
    {
     "rank": 32,
@@ -290,7 +290,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1360,
-    "value": 41748264441
+    "value": 41750211539
    },
    {
     "rank": 37,
@@ -326,19 +326,19 @@
    },
    {
     "rank": 41,
+    "name": "Itz Olsen",
+    "vocation": "Elder Druid",
+    "world": "Gentebra",
+    "level": 1336,
+    "value": 39581731327
+   },
+   {
+    "rank": 42,
     "name": "Nezuko Kirishima",
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1335,
     "value": 39547760603
-   },
-   {
-    "rank": 42,
-    "name": "Itz Olsen",
-    "vocation": "Elder Druid",
-    "world": "Gentebra",
-    "level": 1334,
-    "value": 39451653014
    },
    {
     "rank": 43,
@@ -378,7 +378,7 @@
     "vocation": "Elder Druid",
     "world": "Gentebra",
     "level": 1287,
-    "value": 35371237647
+    "value": 35373744054
    },
    {
     "rank": 48,
