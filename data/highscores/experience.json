@@ -3528,5 +3528,12 @@
   "level": 560,
   "source": "TibiaData highscores",
   "capturedAt": "2026-12-31T16:19:11.664Z"
+ },
+ "2027-01-01": {
+  "value": 2898211297,
+  "rank": 250,
+  "level": 560,
+  "source": "TibiaData highscores",
+  "capturedAt": "2027-01-01T12:35:37.297Z"
  }
 }
